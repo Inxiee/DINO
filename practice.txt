@@ -1,0 +1,36 @@
+{
+        id: '',
+        name: '',
+        period: 'Late Jurassic',
+        diet: 'Herbivore',
+        size: '26m long, 16m tall',
+        description: 'One of the tallest and largest dinosaurs, known for its very long neck and forelimbs that were longer than its hindlimbs.',
+        image: ''
+    },
+
+
+metriorhynchus
+
+https://static.wikia.nocookie.net/jurassicpark/images/9/93/Metriorhynchus-render-10.png/revision/latest?cb=20250802154218
+
+liopleurodon
+
+https://static.wikia.nocookie.net/vsbattles/images/a/af/Liopleurodon_RL.png/revision/latest?cb=20231223054828
+
+dakosaurus 
+
+https://e7.pngegg.com/pngimages/909/1003/png-clipart-velociraptor-film-dinosaur-jurassic-park-jurassic-world-fallen-kingdom-fauna-terrestrial-animal.png
+
+
+rhamphorhynchus 
+
+https://static.wikia.nocookie.net/dino/images/a/a1/5925555_orig.png/revision/latest?cb=20150913191915
+
+
+dimorphodon 
+
+https://static.wikia.nocookie.net/jurassicpark/images/1/17/Dimorphodonjw.png/revision/latest?cb=20150227001600
+
+archaeopteryx 
+
+https://ark.wiki.gg/images/thumb/Archaeopteryx_PaintRegion2_ASA.png/300px-Archaeopteryx_PaintRegion2_ASA.png?342807

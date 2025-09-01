@@ -1,0 +1,222 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+h4{
+	text-decoration:underline blue 2px;
+	font-size:20px;
+	margin-bottom:10px;
+}
+
+.aa{
+		width:100px;
+	height:30px;
+	border-radius:30px;
+	background-color:Blur(4%);
+	position:right;
+	font-family: "Courier New", Courier, monospace;
+	font-size:20px;
+margin-bottom:50px;
+margin-left:50px;		
+
+}
+
+h1{
+    font-size: 60px;
+	margin-left:10px;
+    color:steelblue;
+	text-align:center;
+	margin-bottom:20px;
+}
+
+h3{
+    font-size: 60px;
+	margin-left:10px;
+    color:lightsteelblue;
+	text-align:center;
+	margin-bottom:20px;
+}
+
+
+.aa:hover{
+	text-decoration:none;
+font-weight:bolder;
+font-family: "Times New Roman", Times, serif;
+border-radius:20px;
+	color:#d48860;
+	width:120px;
+	height:34px;
+	background-color:Blur (2%);
+}
+
+.ee{
+ width: 190px;
+	margin-top:0px;
+	margin-left:10px;	
+	padding:0px;
+		padding-right:1074px;
+	}
+	
+	
+	.background{
+background:transparent;
+	}
+	
+.ww{
+	  font-family: "Papyrus", fantasy;
+	    font-size:20px;		
+opacity: 0;
+  animation: fadeIn 2.5s ease-in forwards;
+  }
+  
+  @keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+		  
+.btn:hover{
+	text-decoration:none;
+font-weight:bolder;
+font-family: "Times New Roman", Times, serif;
+border-radius:20px;
+	color:#d48860;
+	width:120px;
+	height:34px;
+	background-color:#e0e799;
+}
+
+.nn:hover{
+	text-decoration:none;
+font-weight:bolder;
+font-family: "Times New Roman", Times, serif;
+border-radius:20px;
+	color:#d48860;
+	width:120px;
+	height:34px;
+	background-color:#e0e799;
+}
+
+.btn{
+	width:100px;
+	height:30px;
+	border-radius:30px;
+	background-color:#94e399;
+	position:center;
+	font-family: "Courier New", Courier, monospace;
+	font-size:20px;
+	margin:50px;
+}
+
+
+.gallery {
+	background:transparent;
+	margin:auto;
+	padding-right: 2%;;
+  display:block;
+  grid-template-rows:0%; /* 2 images per column */
+  gap: 25px;
+  justify-content:center; /* align columns to the left */
+opacity: 0;
+  animation: fadeIn 2.5s ease-in forwards;
+  }
+  
+  @keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.gallery img {
+  width: 600px;
+  height: 400px;
+  object-fit: cover;
+
+            transition: transform 0.5s ease, filter 0.3s ease;
+
+  border-radius: 60px;
+  box-shadow: 0% ;
+  
+}
+
+.gallery:hover{
+	opacity: 0;
+}
+
+
+.nn{
+	width:100px;
+	height:30px;
+	border-radius:30px;
+	background-color:#94e399;
+		margin-left:100px;
+		position:center;
+	font-family: "Courier New", Courier, monospace;
+	font-size:20px;
+}
+.ss{
+	background-image:url('https://wallpaperaccess.com/full/3215989.jpg');
+	background-size:cover;
+	color:white;
+}
+
+
+.logo{
+    width: 190px;
+	margin:0px;
+	margin-left:30px;
+}
+
+ .background-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1; /* Puts the video behind the content */
+    }
+	.autorotate{
+		animation: autoRotateAnimation;
+		animation-timeline: view();
+	}
+	@keyframes autoRotateAnimation{
+		from{
+			transform:rotate(0deg);
+		}
+		to{
+			transform:rotate(360deg);
+		}
+	}
+
+	.autoshow{ 
+		animation: autoShowAnimation both;
+        animation-timeline:view(70% 5%);
+	}
+	@keyframes autoShowAnimation{
+		from{
+			opacity: 0;
+			transform: translateY(200px) scale(0.3);
+		}to{
+			opacity: 1;
+			transform: translateY(0) scale(1);
+		}
+	}
+
+	.autoblur{ 
+		animation: autoBlurAnimation linear both;
+        animation-timeline:view();
+	}
+	@keyframes autoBlurAnimation{
+		0%{
+			filter: blur(40px);
+		}
+		45%,55%{
+			filter: blur(0px);
+		}
+		100%{
+			filter: blur(40px);
+		}
+	}

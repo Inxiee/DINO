@@ -1,0 +1,140 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.bcvideo{
+	position:absolute;
+	right:0;
+	bottom:0;
+	margin:0;
+	z-index:-1;
+}
+
+.hero{
+    width: 70%;
+    height: 100vh;
+    position: relative;
+    padding:0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+nav{
+    width: 100%;
+    position: absolute;
+    top: 10px;
+    left: 30px;
+    padding: 10px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+	
+}
+
+a:hover{
+	text-decoration:none;
+font-weight:bolder;
+font-family:serif;
+border-radius:5px;
+	color:white;
+	font-size:20px;
+	border:solid;
+		border-radius:25px;
+		border-color:#0a090b;
+		border-width:3px;
+		background-color:#8e1ee9;
+		background-color:transparent;
+
+}
+
+p:hover{
+font-weight:bolder;
+}
+	
+nav .logo{
+    width: 190px;
+	margin-top:3px;
+	margin-left:0px;	
+	padding:0px;
+	border-radius:20px;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    margin-left: 20px;
+}
+ nav ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 17px;
+	  font-family: "Papyrus", fantasy;
+border:solid;
+padding:5px;
+	width:1px;
+	background-color:white;
+	border-radius:30px;
+ }
+ 
+ p{
+	 margin-left:140px;
+ }
+ 
+ body {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.content{
+    text-align: center;
+}
+
+.content h1{
+    font-size: 60px;
+	margin:50px;
+	margin-left:190px;
+	padding:10px;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.5s;
+}
+
+.content h1:hover{
+    -webkit-text-strike: 2px #fff;
+    color: transparent;
+
+}
+
+.content a{
+    text-decoration:none;
+    display: inline-block;
+    color: #fff;
+    font-size: 24px;
+    border: 2px solid #fff;
+    padding: 14px 70px;
+    border-radius: 50px;
+    margin-top: 20px;
+
+}
+
+
+
+
+@media(min-aspect-ratio:16/9){
+    .content{
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media(min-aspect-ratio:16/9){
+   .bcvideo{
+	   width:100%;
+	   height:auto%;
+   }
+}

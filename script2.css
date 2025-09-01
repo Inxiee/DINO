@@ -1,0 +1,339 @@
+/* Basic Reset & Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+	background: linear-gradient(to top, #32CD32, #FFFFFF);
+    color: #333;
+}
+
+
+header {
+	color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    margin-bottom: 70px;
+    font-size: 3em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+nav{
+    width: 88%;
+    position: absolute;
+    top: 10px;
+    left: 0px;
+    padding: 10px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+	
+}
+
+a:hover{
+	text-decoration:none;
+font-weight:bolder;
+font-family:serif;
+border-radius:5px;
+	color:white;
+	font-size:20px;
+	border:solid;
+		border-radius:25px;
+		border-color:#0a090b;
+		border-width:3px;
+		background-color:#8e1ee9;
+		background-color:transparent;
+
+}
+
+
+p:hover{
+font-weight:bolder;
+}
+	
+nav .logo{
+    width: 190px;
+	margin-top:0px;
+	margin-left:0px;	
+	padding:0px;
+	border-radius:20px;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    margin-left: 25px;
+}
+
+  nav ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 17px;
+	  font-family: "Papyrus", fantasy;
+border:solid;
+padding:5px;
+	width:1px;
+	background-color:white;
+	border-radius:30px;
+ }
+
+#searchInput {
+    padding: 10px 15px;
+	margin-bottom:0px;
+    width: 10%;
+    max-width: 400px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1em;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+    outline: none;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 25px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.dinosaur-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animation on hover */
+    text-align: center;
+    padding-bottom: 15px;
+    opacity: 0; /* For fade-in animation */
+    transform: translateY(20px); /* For slide-up animation */
+    animation: fadeInSlideUp 0.5s forwards ease-out; /* Apply initial animation */
+}
+
+.dinosaur-card:nth-child(even) { /* Example: Stagger animation */
+    animation-delay: 0.1s;
+}
+.dinosaur-card:nth-child(3n) {
+    animation-delay: 0.2s;
+}
+/* ... add more nth-child delays for a more staggered effect ... */
+
+
+.dinosaur-card:hover {
+    transform: translateY(-5px) scale(1.02); /* Lift and slight scale */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.dinosaur-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.dinosaur-card h3 {
+    margin: 15px 0 10px;
+    color: #333;
+    font-size: 1.4em;
+}
+
+.dinosaur-card p {
+    font-size: 0.9em;
+    color: #666;
+    padding: 0 15px;
+}
+
+#noResults {
+    grid-column: 1 / -1; /* Span across all columns */
+    text-align: center;
+    font-size: 1.2em;
+    color: #888;
+    padding: 50px;
+}
+
+/* Modal Styling */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0,0,0,0.7); /* Black w/ opacity */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    padding: 20px;	/* Add some padding */
+	backdrop-filter:blur(5px); /* Optional: blur background */
+opacity: 0;
+  animation: fadeIn 2.5s ease-in forwards;
+  }
+  
+  @keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    position: relative;
+    animation: zoomIn 0.3s ease-out; /* Modal open animation */
+}
+
+.modal-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.modal-content h2 {
+    color: #4CAF50;
+    font-size: 2em;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.modal-content strong.label {
+    color: #555;
+    display: inline-block; /* Keep label and value on same line */
+    min-width: 70px; /* Align labels */
+}
+
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #333;
+    text-decoration: none;
+}
+
+#pronounceButton {
+    background-color: #007BFF; /* Blue for action */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 20px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#pronounceButton:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Animations */
+@keyframes fadeInSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        padding: 15px;
+        gap: 15px;
+    }
+    .modal-content {
+        width: 95%;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 15px;
+    }
+    h1 {
+        font-size: 1.8em;
+    }
+    #searchInput {
+        width: 90%;
+    }
+    .dinosaur-card {
+        padding-bottom: 10px;
+    }
+    .dinosaur-card h3 {
+        font-size: 1.2em;
+    }
+    .modal-content h2 {
+        font-size: 1.8em;
+    }
+    .modal-content p {
+        font-size: 0.9em;
+    }
+}
+.bcvideo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    /* Your foreground content */
+    .content {
+      position: relative;
+      z-index: 1;
+      color: white;
+    }
+
+    .spacer {
+      height: 2000px; /* to show scrolling */
+    }
